@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <title>Checkout - Book Your Car | Big C Autos</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="Car Rental Booking, Complete Your Reservation" name="keywords">
+    <meta content="Complete your car rental booking at Big C Autos with our simple and secure checkout process." name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.svg" rel="icon" type="image/svg+xml">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Rubik&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-dark py-3 px-lg-5 d-none d-lg-block">
+        <div class="row">
+            <div class="col-md-6 text-center text-lg-left mb-2 mb-lg-0">
+                <div class="d-inline-flex align-items-center">
+                    <a class="text-body pr-3" href="tel:+233536613123"><i class="fa fa-phone-alt mr-2"></i>+233 536 613 123</a>
+                    <span class="text-body">|</span>
+                    <a class="text-body px-3" href="https://wa.me/233536613123" target="_blank"><i class="fab fa-whatsapp mr-2"></i>WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+    <!-- Navbar Start -->
+    <div class="container-fluid position-relative nav-bar p-0">
+        <div class="position-relative px-lg-5" style="z-index: 9;">
+            <nav class="navbar navbar-expand-lg bg-secondary navbar-dark py-3 py-lg-0 pl-3 pl-lg-5">
+                <a href="index.html" class="navbar-brand">
+                    <h1 class="text-uppercase text-primary mb-1">Big C Autos</h1>
+                </a>
+                <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-between px-3" id="navbarCollapse">
+                    <div class="navbar-nav ml-auto py-0">
+                        <a href="index.html" class="nav-item nav-link">Home</a>
+                        <a href="cars.html" class="nav-item nav-link">Cars</a>
+                        <a href="about.html" class="nav-item nav-link">About</a>
+                        <a href="contact.html" class="nav-item nav-link">Contact</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+    <!-- Page Header Start -->
+    <div class="container-fluid py-5 bg-light" style="margin-bottom: 90px;">
+        <div class="container pt-5 pb-3">
+            <h1 class="display-4 text-uppercase text-center mb-3">Complete Your Booking</h1>
+            <p class="text-center text-muted">Secure and Easy Car Rental Checkout</p>
+        </div>
+    </div>
+    <!-- Page Header End -->
+
+    <!-- Checkout Section Start -->
+    <div class="container-fluid py-5">
+        <div class="checkout-container">
+
+            <div class="row">
+                <!-- Left Column - Forms -->
+                <div class="col-lg-8 col-md-12 order-lg-1 order-2">
+                    <div class="success-message" id="success-msg">
+                        <i class="fa fa-check-circle mr-2"></i> Your booking has been submitted! Check your email for confirmation.
+                    </div>
+
+                    <!-- Customer Details Section -->
+                    <div class="form-section">
+                        <h3><i class="fa fa-user mr-2"></i>Your Details</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Full Name <span class="required">*</span></label>
+                                <input type="text" class="form-control" id="fullName" placeholder="e.g., John Doe" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Email <span class="required">*</span></label>
+                                <input type="email" class="form-control" id="email" placeholder="e.g., john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Phone Number <span class="required">*</span></label>
+                                <input type="tel" class="form-control" id="phone" placeholder="e.g., 0536613123" required>
+                            </div>
+                            <div class="form-group">
+                                <label>License Number <span class="required">*</span></label>
+                                <input type="text" class="form-control" id="license" placeholder="e.g., GHA123456" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Rental Details Section -->
+                    <div class="form-section">
+                        <h3><i class="fa fa-calendar-alt mr-2"></i>Rental Details</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Pickup Location <span class="required">*</span></label>
+                                <select class="form-control" id="pickupLocation" required>
+                                    <option value="">-- Select Location --</option>
+                                    <option value="accra">Accra</option>
+                                    <option value="kumasi">Kumasi</option>
+                                    <option value="takoradi">Takoradi</option>
+                                    <option value="tema">Tema</option>
+                                    <option value="sekondi">Sekondi</option>
+                                    <option value="cape-coast">Cape Coast</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Return Location <span class="required">*</span></label>
+                                <select class="form-control" id="returnLocation" required>
+                                    <option value="">-- Select Location --</option>
+                                    <option value="accra">Accra</option>
+                                    <option value="kumasi">Kumasi</option>
+                                    <option value="takoradi">Takoradi</option>
+                                    <option value="tema">Tema</option>
+                                    <option value="sekondi">Sekondi</option>
+                                    <option value="cape-coast">Cape Coast</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Pickup Date <span class="required">*</span></label>
+                                <input type="date" class="form-control" id="pickupDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Return Date <span class="required">*</span></label>
+                                <input type="date" class="form-control" id="returnDate" required onchange="calculateTotal()">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Pickup Time <span class="required">*</span></label>
+                            <input type="time" class="form-control" id="pickupTime" required>
+                        </div>
+                    </div>
+
+                    <!-- Payment Section -->
+                    <div class="form-section">
+                        <h3><i class="fa fa-credit-card mr-2"></i>Payment Method</h3>
+                        <p class="text-muted mb-3">Select your preferred payment method:</p>
+
+                        <div class="payment-method">
+                            <input type="radio" name="payment" id="payment-mtn" value="mtn" onchange="updatePaymentInfo()">
+                            <label for="payment-mtn" style="margin: 0; cursor: pointer; flex: 1;">
+                                <strong>MTN Mobile Money</strong>
+                                <div class="payment-info">Send payment to +233 536 613 123</div>
+                            </label>
+                        </div>
+
+                        <div class="payment-method">
+                            <input type="radio" name="payment" id="payment-vodafone" value="vodafone" onchange="updatePaymentInfo()">
+                            <label for="payment-vodafone" style="margin: 0; cursor: pointer; flex: 1;">
+                                <strong>Vodafone Cash</strong>
+                                <div class="payment-info">Send payment to +233 536 613 123</div>
+                            </label>
+                        </div>
+
+                        <div class="payment-method">
+                            <input type="radio" name="payment" id="payment-card" value="card" onchange="updatePaymentInfo()">
+                            <label for="payment-card" style="margin: 0; cursor: pointer; flex: 1;">
+                                <strong>Card Payment</strong>
+                                <div class="payment-info">Visa, Mastercard, or Verve accepted</div>
+                            </label>
+                        </div>
+
+                        <div class="payment-method">
+                            <input type="radio" name="payment" id="payment-cash" value="cash" onchange="updatePaymentInfo()">
+                            <label for="payment-cash" style="margin: 0; cursor: pointer; flex: 1;">
+                                <strong>Cash on Pickup</strong>
+                                <div class="payment-info">Pay when you collect the vehicle</div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Terms Section -->
+                    <div class="form-section">
+                        <div class="form-group">
+                            <div class="form-check">
+                                <input type="checkbox" class="form-check-input" id="agreeTerms" required>
+                                <label class="form-check-label" for="agreeTerms">
+                                    I agree to the <a href="#">terms and conditions</a> and <a href="#">privacy policy</a>
+                                </label>
+                            </div>
+                        </div>
+
+                        <button class="btn-submit" onclick="submitBooking()">
+                            <i class="fa fa-lock mr-2"></i>Confirm Booking
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Right Column - Order Summary -->
+                <div class="col-lg-4 col-md-12 order-lg-2 order-1 mb-4 mb-lg-0">
+                    <div class="sidebar">
+                        <div class="car-summary">
+                            <i class="fas fa-car" style="font-size: 40px; color: #ddd; margin-bottom: 10px;"></i>
+                            <h4 id="carName">Toyota Corolla 2015</h4>
+                            <p class="text-muted">Premium Sedan Rental</p>
+                        </div>
+
+                        <div class="price-breakdown">
+                            <div class="price-item">
+                                <span>Daily Rate</span>
+                                <span id="dailyRate">₵250</span>
+                            </div>
+                            <div class="price-item">
+                                <span id="daysLabel">Days</span>
+                                <span id="daysCount">0</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Subtotal</span>
+                                <span id="subtotal">₵0</span>
+                            </div>
+                            <div class="price-item">
+                                <span>Insurance (optional)</span>
+                                <span>+₵20/day</span>
+                            </div>
+                            <div class="price-item total">
+                                <span>Total Amount</span>
+                                <span id="totalAmount">₵0</span>
+                            </div>
+                        </div>
+
+                        <div class="alert alert-info">
+                            <small><strong>Note:</strong> Booking confirmation will be sent to your email. Contact us on WhatsApp for instant support.</small>
+                        </div>
+
+                        <a href="cars.html" class="btn btn-secondary btn-block mb-2">
+                            <i class="fa fa-arrow-left mr-2"></i>Back to Cars
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Checkout Section End -->
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-secondary py-5 px-sm-3 px-md-5" style="margin-top: 90px;">
+        <div class="row pt-5">
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-uppercase text-light mb-4">Contact Big C Autos</h4>
+                <p class="mb-2"><i class="fa fa-map-marker-alt text-white mr-3"></i>Nsawam Rd, Accra, Ghana</p>
+                <p class="mb-2"><i class="fa fa-phone-alt text-white mr-3"></i>+233 536 613 123</p>
+                <p class="mb-4"><i class="fa fa-envelope text-white mr-3"></i>benkizzle19@gmail.com</p>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-uppercase text-light mb-4">Quick Links</h4>
+                <div class="d-flex flex-column justify-content-start">
+                    <a class="text-body mb-2" href="index.html"><i class="fa fa-angle-right text-white mr-2"></i>Home</a>
+                    <a class="text-body mb-2" href="cars.html"><i class="fa fa-angle-right text-white mr-2"></i>Browse Cars</a>
+                    <a class="text-body mb-2" href="about.html"><i class="fa fa-angle-right text-white mr-2"></i>About Us</a>
+                    <a class="text-body mb-2" href="contact.html"><i class="fa fa-angle-right text-white mr-2"></i>Contact</a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-uppercase text-light mb-4">Payment Methods</h4>
+                <p class="text-body mb-2">We accept:</p>
+                <ul class="text-body">
+                    <li>MTN Mobile Money</li>
+                    <li>Vodafone Cash</li>
+                    <li>Bank Cards</li>
+                    <li>Cash Payment</li>
+                </ul>
+            </div>
+            <div class="col-lg-3 col-md-6 mb-5">
+                <h4 class="text-uppercase text-light mb-4">Connect With Us</h4>
+                <div class="d-flex justify-content-start">
+                    <a class="btn btn-lg btn-dark btn-lg-square mr-2" href="https://wa.me/233536613123" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    <a class="btn btn-lg btn-dark btn-lg-square mr-2" href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-lg btn-dark btn-lg-square" href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid bg-dark py-4 px-sm-3 px-md-5">
+        <p class="mb-2 text-center text-body">&copy; <a href="index.html">Big C Autos</a>. All Rights Reserved.</p>
+        <p class="mb-1 text-center text-body">Premium Car Rental Services in Ghana</p>
+        <p class="m-0 text-center text-body">Developed by <a href="https://jeaptech.vercel.app/" target="_blank" rel="noopener noreferrer" class="text-primary">JeapTech</a></p>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="fa fa-angle-double-up"></i></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <script>
+        const cars = {
+            'toyota-corolla': { name: 'Toyota Corolla 2015', price: 250 },
+            'honda-civic': { name: 'Honda Civic 2020', price: 320 },
+            'hyundai-elantra': { name: 'Hyundai Elantra 2019', price: 200 },
+            'suzuki-swift': { name: 'Suzuki Swift 2022', price: 200 },
+            'toyota-landcruiser': { name: 'Toyota Land Cruiser Prado 2020', price: 300 },
+            'volkswagen-golf': { name: 'Volkswagen Golf GTI 2018', price: 180 }
+        };
+
+        function initBooking() {
+            const params = new URLSearchParams(window.location.search);
+            const carId = params.get('car') || 'toyota-corolla';
+            const car = cars[carId];
+
+            if (car) {
+                document.getElementById('carName').textContent = car.name;
+                document.getElementById('dailyRate').textContent = '₵' + car.price;
+                window.currentCarPrice = car.price;
+            }
+
+            // Set minimum dates
+            const today = new Date();
+            const tomorrow = new Date(today);
+            tomorrow.setDate(tomorrow.getDate() + 1);
+            
+            document.getElementById('pickupDate').min = today.toISOString().split('T')[0];
+            document.getElementById('returnDate').min = tomorrow.toISOString().split('T')[0];
+            document.getElementById('pickupDate').value = today.toISOString().split('T')[0];
+            document.getElementById('returnDate').value = tomorrow.toISOString().split('T')[0];
+
+            calculateTotal();
+        }
+
+        function calculateTotal() {
+            const pickupDate = new Date(document.getElementById('pickupDate').value);
+            const returnDate = new Date(document.getElementById('returnDate').value);
+
+            if (pickupDate && returnDate && returnDate > pickupDate) {
+                const days = Math.ceil((returnDate - pickupDate) / (1000 * 60 * 60 * 24));
+                const subtotal = days * window.currentCarPrice;
+
+                document.getElementById('daysCount').textContent = days;
+                document.getElementById('daysLabel').textContent = days === 1 ? 'Day' : 'Days';
+                document.getElementById('subtotal').textContent = '₵' + subtotal;
+                document.getElementById('totalAmount').textContent = '₵' + subtotal;
+            }
+        }
+
+        function updatePaymentInfo() {
+            const paymentMethods = document.querySelectorAll('.payment-method');
+            paymentMethods.forEach(m => m.classList.remove('active'));
+            
+            const selected = document.querySelector('input[name="payment"]:checked');
+            if (selected) {
+                selected.closest('.payment-method').classList.add('active');
+            }
+        }
+
+        function submitBooking() {
+            const fullName = document.getElementById('fullName').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const license = document.getElementById('license').value.trim();
+            const pickupLoc = document.getElementById('pickupLocation').value;
+            const returnLoc = document.getElementById('returnLocation').value;
+            const pickupDate = document.getElementById('pickupDate').value;
+            const returnDate = document.getElementById('returnDate').value;
+            const pickupTime = document.getElementById('pickupTime').value;
+            const payment = document.querySelector('input[name="payment"]:checked');
+            const terms = document.getElementById('agreeTerms').checked;
+
+            if (!fullName || !email || !phone || !license || !pickupLoc || !returnLoc || !pickupDate || !returnDate || !pickupTime || !payment || !terms) {
+                alert('Please fill in all required fields.');
+                return;
+            }
+
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                alert('Please enter a valid email address.');
+                return;
+            }
+
+            // Accept 10-digit Ghana numbers (0XXXXXXXXX) or +233XXXXXXXXX format
+            const phoneRegex = /^(\+233|0)[0-9]{9}$/;
+            if (!phoneRegex.test(phone.replace(/\s/g, ''))) {
+                alert('Please enter a valid Ghana phone number (e.g. 0536613123 or +233536613123).');
+                return;
+            }
+
+            if (license.length < 3) {
+                alert('Please enter a valid license number.');
+                return;
+            }
+
+            // Show success message
+            document.getElementById('success-msg').style.display = 'block';
+            
+            // Scroll to top
+            window.scrollTo(0, 0);
+
+            // Reset form
+            setTimeout(() => {
+                // Send WhatsApp message
+                const message = `New Booking Request:
+Name: ${fullName}
+Email: ${email}
+Phone: ${phone}
+License: ${license}
+Pickup: ${pickupLoc} on ${pickupDate} at ${pickupTime}
+Return: ${returnLoc} on ${returnDate}
+Payment: ${payment.value}`;
+
+                const whatsappUrl = `https://wa.me/233536613123?text=${encodeURIComponent(message)}`;
+                window.open(whatsappUrl, '_blank');
+            }, 1000);
+        }
+
+        // Initialize on page load
+        window.addEventListener('load', initBooking);
+
+        // Date change listeners
+        document.getElementById('pickupDate').addEventListener('change', calculateTotal);
+    </script>
+</body>
+
+</html>
